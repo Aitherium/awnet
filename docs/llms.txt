@@ -21,7 +21,6 @@ Host a mesh on one machine and join it from another.
 - [awrelay](https://aitherium.github.io/awrelay/) — Portable agent messaging — findings, alerts, coordination.
 - [awwall](https://aitherium.github.io/awwall/) — Say what a workload may reach, and watch everything else fail closed.
 - [awswarm](https://aitherium.github.io/awswarm/) — Run one model too big for any single GPU across a pool of small ones.
-- [awplay](https://aitherium.github.io/awplay/) — Stream a game from your own handheld or PC to your phone, over your own network.
 
 ## Where it lives
 
